@@ -23,6 +23,11 @@
       "title": "Memory",
       "description": "Durable session outcomes in a two-level memory-bank: remember crystallised decisions and recall them on later tasks.",
       "skills": ["memory-bank", "remember", "recall"]
+    },
+    {
+      "title": "CI",
+      "description": "Diagnose red GitHub checks, choose fix horizon, verify locally, and widen with Nx affected when needed.",
+      "skills": ["diagnose-ci"]
     }
   ]
 }

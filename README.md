@@ -47,6 +47,7 @@ npx skills add /Users/jakubchlebowicz/Workspace/GitHub/skills
 | `memory-bank` | Layout and entry contract for the `.memory` / `$HOME/.memory` banks |
 | `remember` | Write crystallised decisions, patterns, practices, domains, sessions |
 | `recall` | Load applicable memory-bank entries before acting |
+| `diagnose-ci` | Remote-first CI diagnosis: root cause, short/mid/long fix horizon, local re-run, Nx affected when the fix is wide |
 
 Worker skills share `skills/validate/validation-contract.md`. The coordinator launches Cursor Task subagents; it reports and does not modify product code.
 
